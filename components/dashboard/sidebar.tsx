@@ -206,7 +206,6 @@ export function DashboardSidebar({ user }: DashboardSidebarProps) {
           href="/dashboard"
           className="group relative overflow-hidden rounded-xl border border-sidebar-border/60 bg-sidebar-accent/30 px-3 py-3"
         >
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.18),transparent_55%)]" />
           <div className="relative flex items-center gap-3">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary shadow-sm">
               <Truck className="h-4 w-4 text-primary-foreground" />

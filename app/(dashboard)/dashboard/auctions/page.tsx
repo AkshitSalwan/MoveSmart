@@ -45,7 +45,7 @@ export default async function LiveAuctionsPage() {
     } else if (now < cooldownEnd) {
       return { status: "cooldown", text: "Selecting winner...", color: "bg-yellow-500/10" }
     } else {
-      return { status: "completed", text: "Ended", color: "bg-blue-500/10" }
+      return { status: "completed", text: "Ended", color: "bg-primary/10" }
     }
   }
 
@@ -70,7 +70,7 @@ export default async function LiveAuctionsPage() {
                 auctionStatus.status === "active" ? "bg-green-600" :
                 auctionStatus.status === "pending" ? "bg-slate-600" :
                 auctionStatus.status === "cooldown" ? "bg-yellow-600" :
-                "bg-blue-600"
+                "bg-primary"
               }`}>
                 {auctionStatus.text}
               </Badge>

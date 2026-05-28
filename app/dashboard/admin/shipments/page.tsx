@@ -21,7 +21,7 @@ function statusClass(status: string) {
     case 'delivered':
       return 'bg-emerald-500/10 text-emerald-700 border-emerald-200 dark:text-emerald-300 dark:border-emerald-800'
     case 'in_transit':
-      return 'bg-blue-500/10 text-blue-700 border-blue-200 dark:text-blue-300 dark:border-blue-800'
+      return 'bg-primary/10 text-primary border-border dark:text-primary dark:border-border'
     case 'booked':
       return 'bg-amber-500/10 text-amber-700 border-amber-200 dark:text-amber-300 dark:border-amber-800'
     case 'cancelled':

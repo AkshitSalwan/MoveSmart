@@ -42,7 +42,7 @@ export async function ShipperDashboard({ user }: ShipperDashboardProps) {
   const getStatusBadge = (status: string) => {
     switch (status) {
       case "open":
-        return <Badge className="bg-blue-500/10 text-blue-600 hover:bg-blue-500/20">Open for Bids</Badge>
+        return <Badge className="bg-primary/10 text-primary hover:bg-primary/20">Open for Bids</Badge>
       case "booked":
         return <Badge className="bg-amber-500/10 text-amber-600 hover:bg-amber-500/20">Booked</Badge>
       case "in_transit":

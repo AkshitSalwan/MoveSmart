@@ -55,7 +55,7 @@ function getShipmentStatusBadgeClass(status: string) {
     case 'delivered':
       return 'bg-emerald-500/10 text-emerald-700 border-emerald-200 dark:text-emerald-300 dark:border-emerald-800'
     case 'in_transit':
-      return 'bg-blue-500/10 text-blue-700 border-blue-200 dark:text-blue-300 dark:border-blue-800'
+      return 'bg-primary/10 text-primary border-border dark:text-primary dark:border-border'
     case 'booked':
       return 'bg-amber-500/10 text-amber-700 border-amber-200 dark:text-amber-300 dark:border-amber-800'
     case 'cancelled':
@@ -190,23 +190,23 @@ export async function AdminDashboard({ user }: AdminDashboardProps) {
           </CardContent>
         </Card>
 
-        <Card className="relative overflow-hidden border-blue-200 bg-linear-to-br from-blue-50 via-blue-50 to-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-blue-900/50 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950">
-          <div className="absolute inset-x-0 top-0 h-1 bg-linear-to-r from-blue-400 to-cyan-400" />
+        <Card className="relative overflow-hidden border-border bg-card shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md">
+          <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary/50 to-accent/50" />
           <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
             <div>
-              <CardTitle className="text-sm font-medium text-blue-900 dark:text-blue-300">Active Shipments</CardTitle>
-              <p className="mt-1 text-xs text-blue-700/80 dark:text-blue-300/80">{numbers.format(stats.activeShipments)} live loads being tracked</p>
+              <CardTitle className="text-sm font-medium text-foreground">Active Shipments</CardTitle>
+              <p className="mt-1 text-xs text-muted-foreground">{numbers.format(stats.activeShipments)} live loads being tracked</p>
             </div>
-            <span className="rounded-full bg-blue-100 p-2 dark:bg-blue-950/50">
-              <Truck className="h-4 w-4 text-blue-700 dark:text-blue-300" />
+            <span className="rounded-full bg-primary/10 p-2">
+              <Truck className="h-4 w-4 text-primary" />
             </span>
           </CardHeader>
           <CardContent className="space-y-3">
-            <p className="text-3xl font-bold leading-none text-blue-950 dark:text-blue-200">{numbers.format(stats.activeShipments)}</p>
-            <div className="inline-flex items-center gap-2 rounded-full bg-blue-100 px-2.5 py-1 text-xs font-medium text-blue-800 dark:bg-blue-950/50 dark:text-blue-300">
+            <p className="text-3xl font-bold leading-none text-foreground">{numbers.format(stats.activeShipments)}</p>
+            <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-2.5 py-1 text-xs font-medium text-primary">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-500 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-blue-600" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-60" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
               </span>
               Fleet activity live
             </div>

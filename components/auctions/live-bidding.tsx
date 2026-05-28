@@ -158,7 +158,7 @@ export function LiveBidding({
       case "cooldown":
         return "bg-yellow-500/10"
       case "completed":
-        return "bg-blue-500/10"
+        return "bg-primary/10"
       default:
         return "bg-slate-500/10"
     }
@@ -173,7 +173,7 @@ export function LiveBidding({
       case "cooldown":
         return <AlertCircle className="h-5 w-5 text-yellow-600" />
       case "completed":
-        return <CheckCircle className="h-5 w-5 text-blue-600" />
+        return <CheckCircle className="h-5 w-5 text-primary" />
       default:
         return null
     }

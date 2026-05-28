@@ -18,7 +18,7 @@ export default async function DashboardLayout({
   return (
     <SidebarProvider>
       <DashboardSidebar user={session.user} />
-      <SidebarInset className="bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.08),transparent_40%),radial-gradient(circle_at_bottom_left,rgba(16,185,129,0.06),transparent_42%)]">
+      <SidebarInset className="bg-background">
         <DashboardHeader user={session.user} />
         <main className="flex-1 px-4 pb-6 pt-4 md:px-6 md:pb-8 md:pt-5">
           {children}

@@ -244,7 +244,7 @@ export function CheckoutForm({
             appearance: {
               theme: 'stripe',
               variables: {
-                colorPrimary: '#3b82f6',
+                colorPrimary: '#6b7280',
                 borderRadius: '8px',
               },
             },

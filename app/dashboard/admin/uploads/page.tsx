@@ -58,7 +58,7 @@ export default async function UploadsPage() {
   const getRoleColor = (role: string) => {
     switch (role) {
       case 'carrier':
-        return 'bg-blue-500/10 text-blue-700 dark:text-blue-300'
+        return 'bg-primary/10 text-primary dark:text-primary'
       case 'shipper':
         return 'bg-purple-500/10 text-purple-700 dark:text-purple-300'
       default:
